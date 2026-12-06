@@ -1,0 +1,6 @@
+print("--- CALCULADORA DE ÍNDICE DE MASA CORPORAL (IMC) ---")
+peso = float(input("Ingrese su peso en kg: "))
+estatura = float(input("Ingrese su estatura en metros: "))
+imc = peso / (estatura ** 2)
+print("\n--- RESULTADO ---")
+print("Su IMC es:", round(imc, 2))
