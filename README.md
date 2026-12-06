@@ -79,3 +79,10 @@ El programa solicitará el peso en kilogramos y la estatura en metros. Después 
 
 - **Nombre:** CASTRO MONTAÑO CRISTIAN GIOVANNI
 
+
+## Próximas mejoras
+
+- Incorporar validaciones para comprobar que el peso y la estatura sean valores positivos.
+- Mostrar una interpretación del resultado del IMC.
+- Mejorar la presentación de los resultados en pantalla.
+
